@@ -1,0 +1,17 @@
+# Virtual environment
+aws/
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Local datasets and logs
+iris.csv
+iris_processed.csv
+*.log
+
+# Credentials and secrets
+.env
+.env.*
+.aws/
